@@ -4,3 +4,5 @@ def reverse(s):
         result+=s[i]
     return result
 print(reverse("kanhu"))
+"""- ime: O(n²) in Python because strings are immutable and concatenation creates new strings.
+- Space: O(n)."""
