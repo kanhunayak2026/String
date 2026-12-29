@@ -7,3 +7,4 @@ def first_unique(s):
             return ch
     return None
 print(first_unique("kanhu"))
+# time comlpexity is O(N)
